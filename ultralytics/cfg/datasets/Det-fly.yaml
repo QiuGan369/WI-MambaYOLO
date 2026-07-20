@@ -1,0 +1,10 @@
+
+
+path: /path/to/det_fly
+train: images/train
+val: images/val
+test: images/test
+
+# Classes
+names:
+  0: drone
